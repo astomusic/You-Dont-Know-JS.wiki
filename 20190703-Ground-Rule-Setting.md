@@ -7,6 +7,6 @@
 * 추가 PR역시 모든 구성원이 리뷰하여 머지된다.
 * 순서 타입과 문법 -> 스코프와 클로저 -> this와 객체 프로토타입 -> 비동기와 성능 -> ES6 & Beyond -> Up & Going
 
-## 이번주 
+## 이번주 (2019.07.03~2019.07.10)
 * Chapter1_Types.md by 현제
 * Chapter2_Values.md by 선진
